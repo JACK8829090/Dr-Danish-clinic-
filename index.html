@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ڈاکٹر محمد دانیش - جنرل فزیشن کلینک</title>
+    <!-- Bootstrap CSS for styling -->
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0d6efd, #0a429b);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            margin-bottom: 20px;
+            background: white;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .category-title {
+            color: white;
+            padding: 12px;
+            border-radius: 10px 10px 0 0;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .bg-maida { background-color: #0b4c8c; }
+        .bg-dil { background-color: #b81d24; }
+        .bg-ent { background-color: #1a73e8; }
+        .bg-seena { background-color: #1e7e34; }
+        .bg-bache { background-color: #d97706; }
+        .bg-general { background-color: #6f42c1; }
+        
+        .disease-list {
+            list-style: none;
+            padding: 20px;
+            margin: 0;
+        }
+        .disease-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .disease-list li:last-child { border-bottom: none; }
+        .disease-list li::before {
+            content: "•";
+            color: #0d6efd;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            padding: 15px 25px;
+            font-weight: bold;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128c7e;
+            color: white;
+        }
+        .section-padding { padding: 60px 0; }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold">ڈاکٹر محمد دانیش</h1>
+            <p class="lead mt-3">جنرل فزیشن - آن لائن اور کلینک مشاورت</p>
+            <p>معدہ، جگر، دل، بلڈ پریشر، شوگر، سانس اور دیگر تمام امراض کا قابل اعتماد علاج</p>
+            <a href="https://wa.me،%20مجھے%20اپائنٹمنٹ%20چاہیے۔" class="btn btn-light btn-lg fw-bold mt-3 px-5 text-primary">
+                <i class="fa-solid fa-calendar-check me-2"></i> ابھی اپائنٹمنٹ بک کریں
+            </a>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <div class="container section-padding">
+        <h2 class="text-center fw-bold mb-5 text-dark">ہمارے ہاں زیر علاج امراض اور خدمات</h2>
+        
+        <div class="row">
+            <!-- 1. معدہ اور جگر کے امراض -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-maida">
+                        <i class="fa-solid fa-stomach"></i> امراض معدہ و جگر
+                    </div>
+                    <ul class="disease-list">
+                        <li>معدے کا السر (Gastric Ulcer)</li>
+                        <li>تیزابیت، بدہضمی (Acidity / Dyspepsia)</li>
+                        <li>پیٹ درد، گیس اور اپھارہ</li>
+                        <li>قبض، اسہال اور آنتوں کے امراض</li>
+                        <li>یرقان (Jaundice) - کالا اور پیلا یرقان</li>
+                        <li>جگر کی سوجن اور سوزش</li>
+                        <li>بواسیر (Piles / Hemorrhoids)</li>
+                        <li>بھوک کی کمی اور وزن میں کمی</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2. دل، بلڈ پریشر اور شوگر -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-dil">
+                        <i class="fa-solid fa-heart-pulse"></i> دل، بلڈ پریشر اور شوگر
+                    </div>
+                    <ul class="disease-list">
+                        <li>ہائی بلڈ پریشر (Hypertension)</li>
+                        <li>شوگر / ذیابیطس (Diabetes Mellitus)</li>
+                        <li>دل کی دھڑکن تیز ہونا (Palpitations)</li>
+                        <li>سینے کا درد اور کمزوری</li>
+                        <li>خون کی کمی (Anemia)</li>
+                        <li>جسمانی تھکن اور نقاہت</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3. کان، ناک اور گلے کے امراض -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-ent">
+                        <i class="fa-solid fa-ear-listen"></i> کان، ناک اور گلے کے امراض
+                    </div>
+                    <ul class="disease-list">
+                        <li>کان کا درد (Ear Pain) اور پیپ آنا</li>
+                        <li>کان میں سیٹی یا شور کی آواز (Tinnitus)</li>
+                        <li>ساعت کی کمزوری (Hearing Loss)</li>
+                        <li>ناک بند ہونا، ناک بہنا، الرجی (Rhinitis)</li>
+                        <li>نکسیر پھوٹنا (Epistaxis)</li>
+                        <li>گلے کی سوزش اور ٹانسلز (Tonsillitis)</li>
+                        <li>آواز بیٹھ جانا اور نگلنے میں دشواری</li>
+                        <li>منہ کے چھالے اور بدبو</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4. سینہ، سانس اور الرجی -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-seena">
+                        <i class="fa-solid fa-lungs"></i> سینہ، سانس اور الرجی کے امراض
+                    </div>
+                    <ul class="disease-list">
+                        <li>دمہ (Asthma) اور الرجی</li>
+                        <li>سانس پھولنا اور COPD</li>
+                        <li>سینے کا انفیکشن (Chest Infection)</li>
+                        <li>کھانسی، بخار اور گلے کی تکالیف</li>
+                        <li>نمونیا (Pneumonia)</li>
+                        <li>ٹی بی کی ابتدائی تشخیص و رہنمائی</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5. بچوں کے امراض -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-bache">
+                        <i class="fa-solid fa-baby"></i> بچوں کے امراض (Pediatric)
+                    </div>
+                    <ul class="disease-list">
+                        <li>بچوں کا بخار، کھانسی اور نزلہ</li>
+                        <li>بچوں کا دودھ نہ پینا اور کمزوری</li>
+                        <li>بچوں کی الرجی اور انفیکشن</li>
+                        <li>بچوں کے معدے اور سینے کے امراض</li>
+                        <li>حفاظتی اور عمومی طبی معائنہ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6. جنرل فزیشن و دیگر مخصوص امراض -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card">
+                    <div class="category-title bg-general">
+                        <i class="fa-solid fa-user-doctor"></i> جنرل میڈیکل و مخصوص امراض
+                    </div>
+                    <ul class="disease-list">
+                        <li>لقوہ (Lakva / Facial Paralysis)</li>
+                        <li>گردوں کی پتھری (Kidney Stones)</li>
+                        <li>پیشاب میں رکاوٹ یا بار بار آنا</li>
+                        <li>آدھے سر کا درد (Migraine) اور بخار</li>
+                        <li>جوڑوں، کمر اور پٹھوں کا درد</li>
+                        <li>اعصابی کمزوری اور ہاتھ پاؤں سن ہونا</li>
+                        <li>نیند کی کمی، بے چینی اور ڈپریشن</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer / Contact Info -->
+    <div class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <h5>ڈاکٹر محمد دانیش کلینک</h5>
+            <p class="mb-0">© 2026 تمام حقوق محفوظ ہیں۔</p>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button (Change 92301234567 to your real number) -->
+    <a href="https://wa.me،%20مجھے%20طبی%20مشاورت%20چاہیے۔" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp fa-2x"></i>
+        <span>آن لائن رابطہ کریں</span>
+    </a>
+
+</body>
+</html>
